@@ -10,3 +10,11 @@ updates:
    directory: "/"
    schedule:
      interval: weekly
+   # Minor and patch bumps ride together; majors still get their own pull request.
+   groups:
+     minor-and-patch:
+       patterns:
+         - "*"
+       update-types:
+         - "minor"
+         - "patch"
